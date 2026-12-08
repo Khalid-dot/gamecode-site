@@ -1,0 +1,59 @@
+/* ============================================================================
+ * GameCode — Design Tokens (Dark-Slate Game-Engine Workbench)
+ * Deliberately distinct from Infotainment Academy's warm sunlit studio UI.
+ * ============================================================================ */
+
+:root {
+  --gc-accent: #10b981;
+  --gc-accent-bright: #34d399;
+  --gc-accent-dark: #059669;
+  --gc-accent-soft: rgba(16, 185, 129, 0.14);
+  --gc-accent-tint: rgba(16, 185, 129, 0.08);
+
+  --gc-ink: #eaf1f8;
+  --gc-ink-soft: #cbd5e1;
+  --gc-muted: #94a3b8;
+  --gc-subtle: #64748b;
+
+  --gc-surface: #121923;
+  --gc-surface-elevated: #172130;
+  --gc-canvas: #0b0f14;
+  --gc-canvas-alt: #0f151d;
+  --gc-line: #212d3d;
+  --gc-line-strong: #324358;
+
+  --gc-terminal-bg: #080b0f;
+  --gc-terminal-surface: #0f151d;
+  --gc-terminal-line: #223042;
+  --gc-terminal-text: #e6efeb;
+  --gc-terminal-muted: #8ca0b5;
+
+  --gc-warn-bg: rgba(245, 158, 11, 0.14);
+  --gc-warn-text: #fbbf24;
+  --gc-warn-border: rgba(245, 158, 11, 0.34);
+
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --container-max: 1180px;
+  --nav-height: 70px;
+  --section-py: 92px;
+  --section-py-sm: 62px;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 18px 44px rgba(0, 0, 0, 0.45);
+  --shadow-terminal: 0 24px 60px rgba(0, 0, 0, 0.56);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-base: 240ms;
+  --t-slow: 480ms;
+}

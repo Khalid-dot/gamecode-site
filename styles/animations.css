@@ -1,0 +1,74 @@
+/* ============================================================================
+ * GameCode — Purposeful, Restrained Motion
+ * ============================================================================ */
+
+/* Typewriter cursor inspired by CodeBuddy hero */
+.typed-cursor {
+  display: inline-block;
+  margin-left: 3px;
+  width: 3px;
+  height: 0.9em;
+  background: var(--gc-accent-bright);
+  vertical-align: -0.08em;
+  animation: gc-blink 1s step-end infinite;
+}
+
+@keyframes gc-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Scroll reveal (applied progressively by app.js) */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--t-slow) var(--ease-out), transform var(--t-slow) var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle TUI swap animation when cycling agents */
+@keyframes gc-tui-enter {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tui__body.is-switching {
+  animation: gc-tui-enter 220ms var(--ease-out);
+}
+
+/* Subtle status indicator pulse on live TUI dot */
+@keyframes gc-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.tui__dot--green {
+  animation: gc-pulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .typed-cursor,
+  .tui__dot--green,
+  .tui__body.is-switching {
+    animation: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
