@@ -18,7 +18,7 @@ window.GAMECODE_CONFIG = {
     name: "GameCode",
     shortMark: "GC",
     parentName: "Infotainment Academy",
-    parentUrl: "../Infotainment Academy/index.html",
+    parentUrl: "https://infotainment-academy-site.vercel.app",
     tagline: "Game Development Team as a Platform",
     description:
       "A locked-down multi-agent C++ and C# engineering platform for Unity and Unreal Engine studios—combining specialized planning, architecture, engine, QA, and documentation agents with human diff approval.",
@@ -926,10 +926,10 @@ window.GAMECODE_CONFIG = {
       {
         title: "Parent Company",
         links: [
-          { label: "Infotainment Academy", href: "../Infotainment Academy/index.html" },
-          { label: "Unreal Co-Development", href: "../Infotainment Academy/index.html#services" },
-          { label: "Paid Pilot (4–6 Weeks)", href: "../Infotainment Academy/index.html#ways-to-build" },
-          { label: "Contact Studio", href: "../Infotainment Academy/index.html#contact" },
+          { label: "Infotainment Academy", href: "https://infotainment-academy-site.vercel.app" },
+          { label: "Unreal Co-Development", href: "https://infotainment-academy-site.vercel.app#services" },
+          { label: "Paid Pilot (4–6 Weeks)", href: "https://infotainment-academy-site.vercel.app#ways-to-build" },
+          { label: "Contact Studio", href: "https://infotainment-academy-site.vercel.app#contact" },
         ],
       },
       {
